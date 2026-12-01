@@ -152,7 +152,7 @@ I spent the academic year 2025–26 visiting the [Department of Social Policy](h
     <span class="project-meta project-meta-inline">
       <strong>Award:</strong>
       <span class="project-event-inline">
-        <a href="https://economicsofeducation.com/es/m-j-san-segundo-2/" target="_blank" rel="noopener noreferrer">María Jesús San Segundo Award 2026</a>.
+        <a href="https://economicsofeducation.com/es/m-j-san-segundo-2/" target="_blank" rel="noopener noreferrer">María Jesús San Segundo Award 2026</a>
       </span>
     </span>
 
