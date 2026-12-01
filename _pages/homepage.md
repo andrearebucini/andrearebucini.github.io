@@ -278,7 +278,7 @@ I spent the academic year 2025–26 visiting the [Department of Social Policy](h
 <div class="presentation-item">
   <div class="presentation-text">
     <span class="presentation-title">
-      <strong>XXXIV AEDE Meeting</strong>
+      <strong>XXXIV Meeting of the Economics of Education Association (AEDE)</strong>
     </span>
 
     <span class="presentation-meta">
@@ -291,7 +291,7 @@ I spent the academic year 2025–26 visiting the [Department of Social Policy](h
 <div class="presentation-item">
   <div class="presentation-text">
     <span class="presentation-title">
-      <strong>10th SEHO Meeting</strong>
+      <strong>10th Meeting of the Society of Economics of the Household (SEHO)</strong>
     </span>
 
     <span class="presentation-meta">
