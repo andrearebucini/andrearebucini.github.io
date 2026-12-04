@@ -15,7 +15,7 @@ author_profile: false
   <a href="#working-papers">Working papers</a>
   <a href="#work-in-progress">Work in progress</a>
   <a href="#publications">Publications</a>
-  <a href="#presentations">Presentations</a>
+  <a href="#snapshots">Snapshots</a>
   <a class="nav-cv-link" href="/files/CV_Andrea_Rebucini.pdf" target="_blank" rel="noopener noreferrer" onclick="this.blur();">CV</a>
 </nav>
 
@@ -99,6 +99,10 @@ I spent the academic year 2025–26 visiting the [Department of Social Policy](h
     <p class="project-classification">
       <strong>Keywords:</strong> spousal death, widowhood, intra-household financial specialisation, financial responsibility, financial literacy, anticipatory adjustment.
     </p>
+
+    <p class="project-classification project-presentations">
+      <strong>Presented at:</strong> UniBg PhD Day (2026); SEHO (2026); International Workshop of the G53 Network Rising Scholars (2026).
+    </p>
   </div>
 </div>
 
@@ -130,6 +134,10 @@ I spent the academic year 2025–26 visiting the [Department of Social Policy](h
 
     <p class="project-classification">
       <strong>Keywords:</strong> spousal death, household wealth, bequests, housing wealth, financial capability, financial literacy.
+    </p>
+
+    <p class="project-classification project-presentations">
+      <strong>Presented at:</strong> UniBg PhD Economics Workshop (2026); MIFE Early Career Workshop (2025); Sapienza PhD Conference in Social Sciences and Economics (2025); Milan PhD Economics Workshop (2025).
     </p>
   </div>
 </div>
@@ -173,6 +181,10 @@ I spent the academic year 2025–26 visiting the [Department of Social Policy](h
     <p class="project-classification">
       <strong>Keywords:</strong> STEM education, gender stereotypes, parental beliefs, parental preferences, information experiment, upper-secondary track choice.
     </p>
+
+    <p class="project-classification project-presentations">
+      <strong>Presented at:</strong> AEDE (2026); UniBg PhD Economics Workshop (2026).
+    </p>
   </div>
 </div>
 
@@ -191,6 +203,10 @@ I spent the academic year 2025–26 visiting the [Department of Social Policy](h
 
     <span class="project-authors">
       with E. Baldazzi and C. Gastaldi
+    </span>
+
+    <span class="project-meta project-meta-inline project-presentations">
+      <strong>Presented at:</strong> UniBg DSE Brown Bag Seminar (2026); Sapienza PhD Conference in Social Sciences and Economics (2026).
     </span>
   </div>
 </div>
@@ -254,65 +270,9 @@ I spent the academic year 2025–26 visiting the [Department of Social Policy](h
 </section>
 
 
-<section id="presentations" class="homepage-section presentations-section" markdown="1">
+<section id="snapshots" class="homepage-section presentations-section" markdown="1">
 
-## Presentations
-
-<p class="section-subtitle">
-  Selected conferences, workshops, and seminars
-</p>
-
-<div class="presentation-item">
-  <div class="presentation-text">
-    <span class="presentation-title">
-      <strong>1st International Workshop of the G53 Network Rising Scholars</strong>
-    </span>
-
-    <span class="presentation-meta">
-      Regional Venue of Calabria, Reggio Calabria, Italy · July 2026
-    </span>
-  </div>
-</div>
-
-
-<div class="presentation-item">
-  <div class="presentation-text">
-    <span class="presentation-title">
-      <strong>XXXIV Meeting of the Economics of Education Association (AEDE)</strong>
-    </span>
-
-    <span class="presentation-meta">
-      University of La Rioja, Logroño, Spain · July 2026
-    </span>
-  </div>
-</div>
-
-
-<div class="presentation-item">
-  <div class="presentation-text">
-    <span class="presentation-title">
-      <strong>10th Meeting of the Society of Economics of the Household (SEHO)</strong>
-    </span>
-
-    <span class="presentation-meta">
-      University of Pavia, Pavia, Italy · June 2026
-    </span>
-  </div>
-</div>
-
-
-<div class="presentation-item">
-  <div class="presentation-text">
-    <span class="presentation-title">
-      <strong>5th MIFE Early Career Workshop</strong>
-    </span>
-
-    <span class="presentation-meta">
-      University of Mannheim / ZEW, Mannheim, Germany · November 2025
-    </span>
-  </div>
-</div>
-
+## Snapshots
 
 <div class="presentation-photo-strip" aria-label="Presentation photos">
   <a class="presentation-photo" href="/images/presentation_phdday_2026.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open presentation photo" onclick="this.blur();">
