@@ -83,7 +83,7 @@ I am an applied microeconomist working at the intersection of household economic
     </span>
 
     <span class="project-meta project-meta-inline project-presentations">
-      <strong>Presented at:</strong> UniBg PhD Day (2026); SEHO (2026); International Workshop of the G53 Network Rising Scholars (2026)
+      <strong>Presented at:</strong> UniBg PhD Day (2026) · <em>SEHO (2026) · <em>International Workshop of the G53 Network Rising Scholars (2026)
     </span>
 
     <button class="abstract-toggle" type="button" aria-expanded="false" onclick="var project=this.closest('.research-project'); var open=project.classList.toggle('is-open'); this.setAttribute('aria-expanded', open ? 'true' : 'false'); this.blur();">
@@ -118,7 +118,7 @@ I am an applied microeconomist working at the intersection of household economic
     </span>
 
     <span class="project-meta project-meta-inline project-presentations">
-      <strong>Presented at:</strong> LSE Social Policy Quantitative Reading Group (2026); UniBg PhD Economics Workshop (2026); MIFE Early Career Workshop (2025); Sapienza PhD Conference in Social Sciences and Economics (2025); Milan PhD Economics Workshop (2025)
+      <strong>Presented at:</strong> LSE Social Policy Quantitative Reading Group (2026) · <em>UniBg PhD Economics Workshop (2026) · <em>MIFE Early Career Workshop (2025) · <em>Sapienza PhD Conference in Social Sciences and Economics (2025) · <em>Milan PhD Economics Workshop (2025)
     </span>
 
     <button class="abstract-toggle" type="button" aria-expanded="false" onclick="var project=this.closest('.research-project'); var open=project.classList.toggle('is-open'); this.setAttribute('aria-expanded', open ? 'true' : 'false'); this.blur();">
@@ -158,7 +158,7 @@ I am an applied microeconomist working at the intersection of household economic
     </span>
 
     <span class="project-meta project-meta-inline project-presentations">
-      <strong>Presented at:</strong> AEDE (2026); UniBg PhD Economics Workshop (2026)
+      <strong>Presented at:</strong> AEDE (2026) · <em>UniBg PhD Economics Workshop (2026)
     </span>
 
     <span class="project-meta project-meta-inline">
@@ -206,7 +206,7 @@ I am an applied microeconomist working at the intersection of household economic
     </span>
 
     <span class="project-meta project-meta-inline project-presentations">
-      <strong>Presented at:</strong> UniBg DSE Brown Bag Seminar (2026); Sapienza PhD Conference in Social Sciences and Economics (2026)
+      <strong>Presented at:</strong> UniBg DSE Brown Bag Seminar (2026) · <em>Sapienza PhD Conference in Social Sciences and Economics (2026)
     </span>
     <button class="abstract-toggle" type="button" aria-expanded="false" onclick="var project=this.closest('.research-project'); var open=project.classList.toggle('is-open'); this.setAttribute('aria-expanded', open ? 'true' : 'false'); this.blur();">
       Abstract
