@@ -1,3 +1,4 @@
+
 ---
 permalink: /
 title: ""
@@ -14,6 +15,7 @@ author_profile: false
   <a href="#about">About</a>
   <a href="#working-papers">Working papers</a>
   <a href="#work-in-progress">Work in progress</a>
+  <a href="#research-ideas">Research ideas</a>
   <a href="#publications">Publications</a>
   <a href="#snapshots">Snapshots</a>
   <a class="nav-cv-link" href="/files/CV_Andrea_Rebucini.pdf" target="_blank" rel="noopener noreferrer" onclick="this.blur();">CV</a>
@@ -22,7 +24,7 @@ author_profile: false
 <section class="bio-section homepage-section" id="research-profile">
   <div class="bio-text" markdown="1">
 
-I am a fourth-year PhD student in [Economics](https://dse.unibg.it/en){:target="_blank" rel="noopener noreferrer"} at the [University of Bergamo](https://www.unibg.it/en){:target="_blank" rel="noopener noreferrer"} (Italy), supervised by [Annalisa Cristini](https://unibg.unifind.cineca.it/individual?uri=http://irises.unibg.it/resource/person/3083){:target="_blank" rel="noopener noreferrer"}. I spent the academic year 2025–26 visiting the [Department of Social Policy](https://www.lse.ac.uk/social-policy){:target="_blank" rel="noopener noreferrer"} at the [London School of Economics and Political Science](https://www.lse.ac.uk/){:target="_blank" rel="noopener noreferrer"}, where I was affiliated with the [Women in Social and Public Policy Research Hub](https://www.lse.ac.uk/social-policy/research/research-clusters/wispprh){:target="_blank" rel="noopener noreferrer"} and hosted by [Almudena Sevilla](https://www.lse.ac.uk/people/almudena-sevilla){:target="_blank" rel="noopener noreferrer"}.  
+I am a fourth-year PhD student in [Economics](https://dse.unibg.it/en){:target="_blank" rel="noopener noreferrer"} at the [University of Bergamo](https://www.unibg.it/en){:target="_blank" rel="noopener noreferrer"} (Italy), supervised by [Annalisa Cristini](https://unibg.unifind.cineca.it/individual?uri=http://irises.unibg.it/resource/person/3083){:target="_blank" rel="noopener noreferrer"}. I spent the academic year 2025–26 visiting the [Department of Social Policy](https://www.lse.ac.uk/social-policy){:target="_blank" rel="noopener noreferrer"} at the [London School of Economics and Political Science](https://www.lse.ac.uk/){:target="_blank" rel="noopener noreferrer"}, where I was affiliated with the [Women in Social and Public Policy Research Hub](https://www.lse.ac.uk/social-policy/research/research-clusters/wispprh){:target="_blank" rel="noopener noreferrer"} and hosted by [Almudena Sevilla](https://www.lse.ac.uk/people/almudena-sevilla){:target="_blank" rel="noopener noreferrer"}.
 
 I am an applied microeconomist working at the intersection of household economics, economics of education, financial literacy, and health economics.
 
@@ -83,7 +85,7 @@ I am an applied microeconomist working at the intersection of household economic
     </span>
 
     <span class="project-meta project-meta-inline project-presentations">
-      <strong>Presented at:</strong> UniBg PhD Day (2026) · <em>SEHO (2026) · <em>International Workshop of the G53 Network Rising Scholars (2026)
+      <strong>Presented at:</strong> UniBg PhD Day (2026) · SEHO (2026) · International Workshop of the G53 Network Rising Scholars (2026)
     </span>
 
     <button class="abstract-toggle" type="button" aria-expanded="false" onclick="var project=this.closest('.research-project'); var open=project.classList.toggle('is-open'); this.setAttribute('aria-expanded', open ? 'true' : 'false'); this.blur();">
@@ -118,7 +120,7 @@ I am an applied microeconomist working at the intersection of household economic
     </span>
 
     <span class="project-meta project-meta-inline project-presentations">
-      <strong>Presented at:</strong> LSE Social Policy Quantitative Reading Group (2026) · <em>UniBg PhD Economics Workshop (2026) · <em>MIFE Early Career Workshop (2025) · <em>Sapienza PhD Conference in Social Sciences and Economics (2025) · <em>Milan PhD Economics Workshop (2025)
+      <strong>Presented at:</strong> LSE Social Policy Quantitative Reading Group (2026) · UniBg PhD Economics Workshop (2026) · MIFE Early Career Workshop (2025) · Sapienza PhD Conference in Social Sciences and Economics (2025) · Milan PhD Economics Workshop (2025)
     </span>
 
     <button class="abstract-toggle" type="button" aria-expanded="false" onclick="var project=this.closest('.research-project'); var open=project.classList.toggle('is-open'); this.setAttribute('aria-expanded', open ? 'true' : 'false'); this.blur();">
@@ -129,7 +131,6 @@ I am an applied microeconomist working at the intersection of household economic
   <div class="project-abstract">
     <p>
       Spousal death can substantially alter older households’ balance sheets, yet little is known about whether post-bereavement wealth declines reflect transfers to heirs, housing reorganisation, or the depletion of assets retained by survivors. I study these mechanisms using longitudinal data from the Survey of Health, Ageing and Retirement in Europe (SHARE) covering 2004–2022, linked to end-of-life interviews that identify the beneficiaries of deceased partners’ estates and primary residences. To limit anticipatory adjustment, I focus on deaths preceded by no reported illness, an illness lasting less than one month, or an accident. I combine propensity score matching with staggered difference-in-differences models and event studies comparing bereaved respondents with continuously partnered controls. Spousal death is associated with an approximately 29% decline in net wealth, driven by reductions of 36% in real assets and approximately 17% in gross financial assets. The decline widens progressively during the first three years after the event. Transfers to other heirs account for part of the loss, but wealth also declines when no transfer is recorded, pointing to housing reorganisation and financial decumulation within the surviving household. Downsizing is associated with larger wealth losses, while co-living is associated with more wealth retained. Financial capability is not uniformly protective: financial literacy and market participation are associated with different pre-bereavement portfolios and subsequent asset adjustments. Wealth losses are also larger among women and individuals experiencing spousal death later in life. The findings show that bereavement changes both the level and composition of wealth available to surviving households.
-      
     </p>
 
     <p class="project-classification">
@@ -158,7 +159,7 @@ I am an applied microeconomist working at the intersection of household economic
     </span>
 
     <span class="project-meta project-meta-inline project-presentations">
-      <strong>Presented at:</strong> AEDE (2026) · <em>UniBg PhD Economics Workshop (2026)
+      <strong>Presented at:</strong> AEDE (2026) · UniBg PhD Economics Workshop (2026)
     </span>
 
     <span class="project-meta project-meta-inline">
@@ -206,8 +207,9 @@ I am an applied microeconomist working at the intersection of household economic
     </span>
 
     <span class="project-meta project-meta-inline project-presentations">
-      <strong>Presented at:</strong> UniBg DSE Brown Bag Seminar (2026) · <em>Sapienza PhD Conference in Social Sciences and Economics (2026)
+      <strong>Presented at:</strong> UniBg DSE Brown Bag Seminar (2026) · Sapienza PhD Conference in Social Sciences and Economics (2026)
     </span>
+
     <button class="abstract-toggle" type="button" aria-expanded="false" onclick="var project=this.closest('.research-project'); var open=project.classList.toggle('is-open'); this.setAttribute('aria-expanded', open ? 'true' : 'false'); this.blur();">
       Abstract
     </button>
@@ -216,7 +218,6 @@ I am an applied microeconomist working at the intersection of household economic
   <div class="project-abstract">
     <p>
       This paper examines the effects of mandatory sex education on adolescent reproductive and sexual health in Europe. We combine cross-country variation in the timing of policy adoption with measures of births, fertility, abortions, and sexually transmitted infections (STIs) among adolescents aged 15–19 from the Global Burden of Disease (GBD) study, produced by the Institute for Health Metrics and Evaluation (IHME). We estimate average treatment effects using a staggered difference-in-differences design that exploits cross-country variation in the timing of policy adoption. The results show gradual and persistent reductions in adolescent births and fertility, with effects increasing as exposure to the policy accumulates. Abortion rates also decline, particularly at longer post-treatment horizons, suggesting that mandatory sex education reduces adolescent pregnancies rather than merely shifting pregnancy outcomes from births to abortions. The policy is additionally associated with a reduction in the STI rate. This aggregate effect is smaller than the fertility-related effects and masks substantial heterogeneity across individual infections. Overall, the findings indicate that the implementation of mandatory sex education programmes in schools improves adolescent reproductive and sexual health, although its effects emerge gradually and vary across outcomes.
-      
     </p>
 
     <p class="project-classification">
@@ -229,6 +230,13 @@ I am an applied microeconomist working at the intersection of household economic
   </div>
 </div>
 
+</section>
+
+
+<section id="research-ideas" class="homepage-section" markdown="1">
+
+## Research ideas
+
 <div class="research-project">
   <div class="project-header">
     <span class="project-title">
@@ -237,6 +245,18 @@ I am an applied microeconomist working at the intersection of household economic
 
     <span class="project-authors">
       with F. Travaglino and P. Marotta
+    </span>
+  </div>
+</div>
+
+<div class="research-project">
+  <div class="project-header">
+    <span class="project-title">
+      <strong>Two parents, one child: Implicit gender stereotypes and parents’ perceptions of academic strengths</strong>
+    </span>
+
+    <span class="project-authors">
+      with A. Cristini and F. Origo
     </span>
   </div>
 </div>
