@@ -111,7 +111,7 @@ I am an applied microeconomist working at the intersection of household economic
 <div class="research-project">
   <div class="project-header">
     <span class="project-title">
-      <strong>Wealth dynamics following spousal death in Europe: The role of bequests, housing, and financial capability</strong>
+      <strong>Wealth dynamics following spousal death in Europe: The role of inheritance, housing, and financial capability</strong>
     </span>
 
     <span class="project-status">
