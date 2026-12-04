@@ -251,7 +251,7 @@ I am an applied microeconomist working at the intersection of household economic
 <div class="research-project">
   <div class="project-header">
     <span class="project-title">
-      <strong>Two parents, one child: Implicit gender stereotypes and parents’ perceptions of academic strengths</strong>
+      <strong>Implicit gender stereotypes and parents’ perceptions of academic strengths</strong>
     </span>
 
     <span class="project-authors">
