@@ -137,7 +137,7 @@ I spent the academic year 2025–26 visiting the [Department of Social Policy](h
     </p>
 
     <p class="project-classification project-presentations">
-      <strong>Presented at:</strong> UniBg PhD Economics Workshop (2026); MIFE Early Career Workshop (2025); Sapienza PhD Conference in Social Sciences and Economics (2025); Milan PhD Economics Workshop (2025).
+      <strong>Presented at:</strong>  LSE Social Policy Quantitative Reading Group (2026); UniBg PhD Economics Workshop (2026); MIFE Early Career Workshop (2025); Sapienza PhD Conference in Social Sciences and Economics (2025); Milan PhD Economics Workshop (2025).
     </p>
   </div>
 </div>
