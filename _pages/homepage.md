@@ -22,9 +22,9 @@ author_profile: false
 <section class="bio-section homepage-section" id="research-profile">
   <div class="bio-text" markdown="1">
 
-I am a fourth-year PhD student in [Economics](https://dse.unibg.it/en){:target="_blank" rel="noopener noreferrer"} at the [University of Bergamo](https://www.unibg.it/en){:target="_blank" rel="noopener noreferrer"} (Italy), supervised by [Annalisa Cristini](https://unibg.unifind.cineca.it/individual?uri=http://irises.unibg.it/resource/person/3083){:target="_blank" rel="noopener noreferrer"}. I am an applied microeconomist working at the intersection of household economics, economics of education, financial literacy, and health economics.
+I am a fourth-year PhD student in [Economics](https://dse.unibg.it/en){:target="_blank" rel="noopener noreferrer"} at the [University of Bergamo](https://www.unibg.it/en){:target="_blank" rel="noopener noreferrer"} (Italy), supervised by [Annalisa Cristini](https://unibg.unifind.cineca.it/individual?uri=http://irises.unibg.it/resource/person/3083){:target="_blank" rel="noopener noreferrer"}. I spent the academic year 2025–26 visiting the [Department of Social Policy](https://www.lse.ac.uk/social-policy){:target="_blank" rel="noopener noreferrer"} at the [London School of Economics and Political Science](https://www.lse.ac.uk/){:target="_blank" rel="noopener noreferrer"}, where I was affiliated with the [Women in Social and Public Policy Research Hub](https://www.lse.ac.uk/social-policy/research/research-clusters/wispprh){:target="_blank" rel="noopener noreferrer"} and hosted by [Almudena Sevilla](https://www.lse.ac.uk/people/almudena-sevilla){:target="_blank" rel="noopener noreferrer"}.  
 
-I spent the academic year 2025–26 visiting the [Department of Social Policy](https://www.lse.ac.uk/social-policy){:target="_blank" rel="noopener noreferrer"} at the [London School of Economics and Political Science](https://www.lse.ac.uk/){:target="_blank" rel="noopener noreferrer"}, where I was affiliated with the [Women in Social and Public Policy Research Hub](https://www.lse.ac.uk/social-policy/research/research-clusters/wispprh){:target="_blank" rel="noopener noreferrer"} and hosted by [Almudena Sevilla](https://www.lse.ac.uk/people/almudena-sevilla){:target="_blank" rel="noopener noreferrer"}.
+I am an applied microeconomist working at the intersection of household economics, economics of education, financial literacy, and health economics.
 
 <div class="news-list">
   <div class="news-item">
@@ -82,6 +82,10 @@ I spent the academic year 2025–26 visiting the [Department of Social Policy](h
       Status: Under review
     </span>
 
+    <span class="project-meta project-meta-inline project-presentations">
+      <strong>Presented at:</strong> UniBg PhD Day (2026); SEHO (2026); International Workshop of the G53 Network Rising Scholars (2026)
+    </span>
+
     <button class="abstract-toggle" type="button" aria-expanded="false" onclick="var project=this.closest('.research-project'); var open=project.classList.toggle('is-open'); this.setAttribute('aria-expanded', open ? 'true' : 'false'); this.blur();">
       Abstract
     </button>
@@ -99,10 +103,6 @@ I spent the academic year 2025–26 visiting the [Department of Social Policy](h
     <p class="project-classification">
       <strong>Keywords:</strong> spousal death, widowhood, intra-household financial specialisation, financial responsibility, financial literacy, anticipatory adjustment.
     </p>
-
-    <p class="project-classification project-presentations">
-      <strong>Presented at:</strong> UniBg PhD Day (2026); SEHO (2026); International Workshop of the G53 Network Rising Scholars (2026).
-    </p>
   </div>
 </div>
 
@@ -115,6 +115,10 @@ I spent the academic year 2025–26 visiting the [Department of Social Policy](h
 
     <span class="project-status">
       Status: Finalising draft
+    </span>
+
+    <span class="project-meta project-meta-inline project-presentations">
+      <strong>Presented at:</strong> LSE Social Policy Quantitative Reading Group (2026); UniBg PhD Economics Workshop (2026); MIFE Early Career Workshop (2025); Sapienza PhD Conference in Social Sciences and Economics (2025); Milan PhD Economics Workshop (2025)
     </span>
 
     <button class="abstract-toggle" type="button" aria-expanded="false" onclick="var project=this.closest('.research-project'); var open=project.classList.toggle('is-open'); this.setAttribute('aria-expanded', open ? 'true' : 'false'); this.blur();">
@@ -135,10 +139,6 @@ I spent the academic year 2025–26 visiting the [Department of Social Policy](h
     <p class="project-classification">
       <strong>Keywords:</strong> spousal death, household wealth, bequests, housing wealth, financial capability, financial literacy.
     </p>
-
-    <p class="project-classification project-presentations">
-      <strong>Presented at:</strong>  LSE Social Policy Quantitative Reading Group (2026); UniBg PhD Economics Workshop (2026); MIFE Early Career Workshop (2025); Sapienza PhD Conference in Social Sciences and Economics (2025); Milan PhD Economics Workshop (2025).
-    </p>
   </div>
 </div>
 
@@ -155,6 +155,10 @@ I spent the academic year 2025–26 visiting the [Department of Social Policy](h
 
     <span class="project-status">
       Status: Finalising draft
+    </span>
+
+    <span class="project-meta project-meta-inline project-presentations">
+      <strong>Presented at:</strong> AEDE (2026); UniBg PhD Economics Workshop (2026)
     </span>
 
     <span class="project-meta project-meta-inline">
@@ -181,10 +185,6 @@ I spent the academic year 2025–26 visiting the [Department of Social Policy](h
     <p class="project-classification">
       <strong>Keywords:</strong> STEM education, gender stereotypes, parental beliefs, parental preferences, information experiment, upper-secondary track choice.
     </p>
-
-    <p class="project-classification project-presentations">
-      <strong>Presented at:</strong> AEDE (2026); UniBg PhD Economics Workshop (2026).
-    </p>
   </div>
 </div>
 
@@ -206,11 +206,28 @@ I spent the academic year 2025–26 visiting the [Department of Social Policy](h
     </span>
 
     <span class="project-meta project-meta-inline project-presentations">
-      <strong>Presented at:</strong> UniBg DSE Brown Bag Seminar (2026); Sapienza PhD Conference in Social Sciences and Economics (2026).
+      <strong>Presented at:</strong> UniBg DSE Brown Bag Seminar (2026); Sapienza PhD Conference in Social Sciences and Economics (2026)
     </span>
+    <button class="abstract-toggle" type="button" aria-expanded="false" onclick="var project=this.closest('.research-project'); var open=project.classList.toggle('is-open'); this.setAttribute('aria-expanded', open ? 'true' : 'false'); this.blur();">
+      Abstract
+    </button>
+  </div>
+
+  <div class="project-abstract">
+    <p>
+      This paper examines the effects of mandatory sex education on adolescent reproductive and sexual health in Europe. We combine cross-country variation in the timing of policy adoption with measures of births, fertility, abortions, and sexually transmitted infections (STIs) among adolescents aged 15–19 from the Global Burden of Disease (GBD) study, produced by the Institute for Health Metrics and Evaluation (IHME). We estimate average treatment effects using a staggered difference-in-differences design that exploits cross-country variation in the timing of policy adoption. The results show gradual and persistent reductions in adolescent births and fertility, with effects increasing as exposure to the policy accumulates. Abortion rates also decline, particularly at longer post-treatment horizons, suggesting that mandatory sex education reduces adolescent pregnancies rather than merely shifting pregnancy outcomes from births to abortions. The policy is additionally associated with a reduction in the STI rate. This aggregate effect is smaller than the fertility-related effects and masks substantial heterogeneity across individual infections. Overall, the findings indicate that the implementation of mandatory sex education programmes in schools improves adolescent reproductive and sexual health, although its effects emerge gradually and vary across outcomes.
+      
+    </p>
+
+    <p class="project-classification">
+      <strong>JEL codes:</strong> I12, I18, I21, J13.
+    </p>
+
+    <p class="project-classification">
+      <strong>Keywords:</strong> Mandatory sex education; adolescent fertility; adolescent births; abortion; sexually transmitted infections; Europe.
+    </p>
   </div>
 </div>
-
 
 <div class="research-project">
   <div class="project-header">
