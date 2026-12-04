@@ -158,7 +158,7 @@ I am an applied microeconomist working at the intersection of household economic
     </span>
 
     <span class="project-meta project-meta-inline project-presentations">
-      <strong>Presented at:</strong> AEDE (2026) · UniBg PhD Economics Workshop (2026)
+      <strong>Presented at:</strong> UniBg PhD Economics Workshop (2026) · AEDE (2026)
     </span>
 
     <span class="project-meta project-meta-inline">
