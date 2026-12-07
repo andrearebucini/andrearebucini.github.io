@@ -27,14 +27,6 @@ I am a fourth-year PhD student in [Economics](https://dse.unibg.it/en){:target="
 
 I am an applied microeconomist working at the intersection of household economics, economics of education, financial literacy, and health economics. My current research on ageing and household finance examines how financial responsibility and financial literacy evolve before spousal death, and how bereavement affects survivors’ wealth through inheritance, housing adjustments, and financial decisions.
 
-<div class="news-list">
-  <div class="news-item">
-    <span class="news-label">News</span>
-    <span class="news-text">
-      In August 2026, I joined the <a href="https://g53network.org/training-and-mentoring/g53-network-rising-scholars/" target="_blank" rel="noopener noreferrer">G53 Financial Literacy and Personal Finance Research Network Rising Scholars</a>, an early-career research community in financial literacy and personal finance.
-    </span>
-  </div>
-
   <div class="news-item">
     <span class="news-label">News</span>
     <span class="news-text">
@@ -42,6 +34,14 @@ I am an applied microeconomist working at the intersection of household economic
     </span>
   </div>
 </div>
+
+<div class="news-list">
+  <div class="news-item">
+    <span class="news-label">News</span>
+    <span class="news-text">
+      In August 2026, I joined the <a href="https://g53network.org/training-and-mentoring/g53-network-rising-scholars/" target="_blank" rel="noopener noreferrer">G53 Financial Literacy and Personal Finance Research Network Rising Scholars</a>, an early-career research community in financial literacy and personal finance.
+    </span>
+  </div>
 
 <p class="bio-links">
   <strong class="bio-links-label">Contact:</strong>
