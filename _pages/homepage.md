@@ -210,7 +210,7 @@ I am also member of the <a href="https://g53network.org/training-and-mentoring/g
     </span>
 
     <span class="project-meta project-meta-inline project-presentations">
-      <strong>Presented at:</strong> HERB (scheduled 2027) · Sapienza PhD Conference in Social Sciences and Economics (2026)
+      <strong>Presented at:</strong> HERB (scheduled 2027) · UniBg DSE Brown Bag Seminar (2026) · Sapienza PhD Conference in Social Sciences and Economics (2026)
     </span>
 
     <button class="abstract-toggle" type="button" aria-expanded="false" onclick="var project=this.closest('.research-project'); var open=project.classList.toggle('is-open'); this.setAttribute('aria-expanded', open ? 'true' : 'false'); this.blur();">
