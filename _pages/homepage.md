@@ -27,18 +27,20 @@ I am a fourth-year PhD student in [Economics](https://dse.unibg.it/en){:target="
 
 I am an applied microeconomist working at the intersection of household economics, economics of education, financial literacy, and health economics. My current research on ageing and household finance examines how financial responsibility and financial literacy evolve before spousal death, and how bereavement affects survivors’ wealth through inheritance, housing adjustments, and financial decisions.
 
+I am also member of the <a href="https://g53network.org/training-and-mentoring/g53-network-rising-scholars/" target="_blank" rel="noopener noreferrer">G53 Financial Literacy and Personal Finance Research Network Rising Scholars</a>, an early-career research community in financial literacy and personal finance.
+
 <div class="news-list">
   <div class="news-item">
     <span class="news-label">News</span>
         <span class="news-text">
-      In October 2026, I started a doctoral research internship at the <a href="https://www.bancaditalia.it/chi-siamo/organizzazione/ac/tutela-educazione-finanziaria/index.html?com.dotmarketing.htmlpage.language=1" target="_blank" rel="noopener noreferrer">Financial Education Directorate</a> of the <a href="https://www.bancaditalia.it/homepage/index.html?com.dotmarketing.htmlpage.language=1" target="_blank" rel="noopener noreferrer">Bank of Italy</a>, working on bank branch closures, microenterprise trust, and financial and digital literacy.
+      In January 2027, I will present at the <a href="https://eventi.unibo.it/workshop-herb" target="_blank" rel="noopener noreferrer">5th Italian Workshop on the Health Economics of Risky Behaviors (HERB)</a>, hosted by the University of Bologna.
     </span>
   </div>
   
   <div class="news-item">
     <span class="news-label">News</span>
     <span class="news-text">
-      In August 2026, I joined the <a href="https://g53network.org/training-and-mentoring/g53-network-rising-scholars/" target="_blank" rel="noopener noreferrer">G53 Financial Literacy and Personal Finance Research Network Rising Scholars</a>, an early-career research community in financial literacy and personal finance.
+      In October 2026, I started a doctoral research internship at the <a href="https://www.bancaditalia.it/chi-siamo/organizzazione/ac/tutela-educazione-finanziaria/index.html?com.dotmarketing.htmlpage.language=1" target="_blank" rel="noopener noreferrer">Financial Education Directorate</a> of the <a href="https://www.bancaditalia.it/homepage/index.html?com.dotmarketing.htmlpage.language=1" target="_blank" rel="noopener noreferrer">Bank of Italy</a>, working on bank branch closures, microenterprise trust, and financial and digital literacy.
     </span>
   </div>
 </div>
